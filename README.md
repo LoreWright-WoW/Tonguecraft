@@ -1,7 +1,7 @@
-# Tonguecraft V2.1
+# Tonguecraft V2
 
 **Author:** LoreWright  
-**Version:** 2.1.0  
+**Version:** 2.1.1
 **Status:** Active Testing  
 
 Tonguecraft is a modular World of Warcraft roleplay (RP) dialect translator. It converts standard English chat into lore-accurate racial dialects natively in-game, supporting both automatic chat translation and manual previewing.
