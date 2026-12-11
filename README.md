@@ -49,3 +49,26 @@ Interface/
     │   ├── Tonguecraft_Troll.toc
     │   └── Dialect.lua
     └── ...
+***text
+Available Race Packs (27)
+Horde: Troll (Darkspear), Orc, Undead (Forsaken), Tauren, Blood Elf, Goblin, Skyborne (Windshaper), Nightborne, Highmountain Tauren, Mag'har Orc, Zandalari Troll, Vulpera
+
+Alliance: Human, Dwarf, Night Elf, Gnome, Draenei, Worgen, Skyborne (High Order), Void Elf, Lightforged Draenei, Dark Iron Dwarf, Kul Tiran, Mechagnome
+
+Neutral: Pandaren, Dracthyr, Earthen
+
+Contributing
+Bug reports, dialect suggestions, and Pull Requests are welcome.
+
+Dialect Feedback: Open a GitHub Issue with the race name, the English input, the current translation, and the suggested improvement.
+
+Code Contributions: Fork the repository, make targeted changes, and submit a Pull Request for review. By submitting a Pull Request, contributors agree that accepted changes become part of this project under the same copyright terms.
+
+License & Rights
+Copyright © 2026 LoreWright. All Rights Reserved.
+
+You may download, install, and use this addon for personal gameplay in World of Warcraft.
+
+You may fork this repository solely for the purpose of submitting Pull Requests or testing local changes.
+
+No Redistribution or Commercial Use: You may not copy, re-upload, redistribute, bundle into addon packs, or sell any part of this codebase or its dialect dictionaries without explicit written permission from the author.
