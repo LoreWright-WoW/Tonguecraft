@@ -39,36 +39,53 @@ Tonguecraft is a modular World of Warcraft roleplay (RP) dialect translator. It 
 4. Launch (or restart) World of Warcraft and ensure **Tonguecraft V2.1 (Core)** and the desired race packs are enabled in the **AddOns** menu.
 
 Expected folder structure:
-```text
-Interface/
-└── AddOns/
-    ├── Tonguecraft/
-    │   ├── Tonguecraft.toc
-    │   └── Tonguecraft.lua
-    ├── Tonguecraft_Troll/
-    │   ├── Tonguecraft_Troll.toc
-    │   └── Dialect.lua
-    └── ...
-***text
-Available Race Packs (27)
-Horde: Troll (Darkspear), Orc, Undead (Forsaken), Tauren, Blood Elf, Goblin, Skyborne (Windshaper), Nightborne, Highmountain Tauren, Mag'har Orc, Zandalari Troll, Vulpera
 
-Alliance: Human, Dwarf, Night Elf, Gnome, Draenei, Worgen, Skyborne (High Order), Void Elf, Lightforged Draenei, Dark Iron Dwarf, Kul Tiran, Mechagnome
+    Interface/
+    └── AddOns/
+        ├── Tonguecraft/
+        │   ├── Tonguecraft.toc
+        │   └── Tonguecraft.lua
+        ├── Tonguecraft_Troll/
+        │   ├── Tonguecraft_Troll.toc
+        │   └── Dialect.lua
+        └── ...
 
-Neutral: Pandaren, Dracthyr, Earthen
+---
 
-Contributing
+## Usage & Slash Commands
+
+| Command / Control | Action |
+| :--- | :--- |
+| `/tc` or `/tonguecraft` | Open or close the Tonguecraft window (Translator tab) |
+| `/tc options` or `/tc config` | Open directly to the Options tab |
+| `/tc toggle` | Toggle Auto-Translate ON / OFF |
+| **Minimap Left-Click** | Open or close the Tonguecraft window |
+| **Minimap Right-Click** | Toggle Auto-Translate ON / OFF |
+| **Start message with `((` or `[[`** | Send an untranslated OOC message while Auto-Translate is ON |
+
+---
+
+## Available Race Packs (27)
+
+- **Horde:** Troll (Darkspear), Orc, Undead (Forsaken), Tauren, Blood Elf, Goblin, Skyborne (Windshaper), Nightborne, Highmountain Tauren, Mag'har Orc, Zandalari Troll, Vulpera
+- **Alliance:** Human, Dwarf, Night Elf, Gnome, Draenei, Worgen, Skyborne (High Order), Void Elf, Lightforged Draenei, Dark Iron Dwarf, Kul Tiran, Mechagnome
+- **Neutral:** Pandaren, Dracthyr, Earthen
+
+---
+
+## Contributing
+
 Bug reports, dialect suggestions, and Pull Requests are welcome.
 
-Dialect Feedback: Open a GitHub Issue with the race name, the English input, the current translation, and the suggested improvement.
+- **Dialect Feedback:** Open a GitHub Issue with the race name, the English input, the current translation, and the suggested improvement.
+- **Code Contributions:** Fork the repository, make targeted changes, and submit a Pull Request for review. By submitting a Pull Request, contributors agree that accepted changes become part of this project under the same copyright terms.
 
-Code Contributions: Fork the repository, make targeted changes, and submit a Pull Request for review. By submitting a Pull Request, contributors agree that accepted changes become part of this project under the same copyright terms.
+---
 
-License & Rights
-Copyright © 2026 LoreWright. All Rights Reserved.
+## License & Rights
 
-You may download, install, and use this addon for personal gameplay in World of Warcraft.
+**Copyright © 2026 LoreWright. All Rights Reserved.**
 
-You may fork this repository solely for the purpose of submitting Pull Requests or testing local changes.
-
-No Redistribution or Commercial Use: You may not copy, re-upload, redistribute, bundle into addon packs, or sell any part of this codebase or its dialect dictionaries without explicit written permission from the author.
+- You may download, install, and use this addon for personal gameplay in World of Warcraft.
+- You may fork this repository solely for the purpose of submitting Pull Requests or testing local changes.
+- **No Redistribution or Commercial Use:** You may not copy, re-upload, redistribute, bundle into addon packs, or sell any part of this codebase or its dialect dictionaries without explicit written permission from the author.
