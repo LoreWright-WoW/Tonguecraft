@@ -58,6 +58,7 @@ Expected folder structure:
 | :--- | :--- |
 | `/tc` or `/tonguecraft` | Open or close the Tonguecraft window (Translator tab) |
 | `/tc options` or `/tc config` | Open directly to the Options tab |
+| '/tc reset' | Reset Window Scale and Center Position |
 | `/tc toggle` | Toggle Auto-Translate ON / OFF |
 | **Minimap Left-Click** | Open or close the Tonguecraft window |
 | **Minimap Right-Click** | Toggle Auto-Translate ON / OFF |
