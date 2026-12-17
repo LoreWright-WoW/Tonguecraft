@@ -5,6 +5,15 @@
 
 **TongueCraft** is a modular, 100% in-game World of Warcraft roleplay (RP) dialect translator. It transforms your everyday English chat into lore-accurate racial speech natively as you press **Enter**—or lets you preview and send lines manually from a clean, two-tab Arcane Gold window.
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=cwasK8fBG_I">
+    <img src="https://img.youtube.com/vi/cwasK8fBG_I/maxresdefault.jpg" alt="TongueCraft Demo Video" width="700">
+  </a>
+  <br>
+  <em>Click above to watch the TongueCraft (WIP) demo on YouTube</em>
+</p>
+
+
 Built in pure Lua with zero external tools, zero lag, and zero API keys required.
 
 ***
