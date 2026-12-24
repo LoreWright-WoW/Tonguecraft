@@ -1,86 +1,86 @@
 # TongueCraft
 
-> **Status: Active Development & Testing (v2.4.18)**  
-> TongueCraft is actively being developed and expanded with regular updates—including new racial phrases, refined translations, and ongoing polish based on real in-game testing and community feedback. If you run into a bug or want to suggest a better phrase for a race, please drop a note on the [GitHub Issue Tracker](https://github.com/LoreWright-WoW/Tonguecraft/issues) or in the comments below!
+**Version:** 2.4.20  
+**Author:** LoreWright  
 
-**TongueCraft** is a modular, 100% in-game World of Warcraft roleplay (RP) dialect translator. It transforms your everyday English chat into lore-accurate racial speech natively as you press **Enter**—or lets you preview and send lines manually from a clean Arcane Gold window paired with a detachable RP Emotes drawer.
+> **Status: Active Development & Testing**  
+> TongueCraft is actively being developed and expanded with regular updates—including new racial phrases, refined translations, and ongoing polish based on real in-game testing and community feedback. If you run into a bug or want to suggest a better phrase for a race, please open an issue on the [GitHub Issue Tracker](https://github.com/LoreWright-WoW/Tonguecraft/issues)!
 
-Built in pure Lua with zero external tools, zero lag, and zero API keys required.
+**TongueCraft** is a modular World of Warcraft roleplay (RP) dialect translator addon. Type naturally in English and let TongueCraft translate your chat in real time into lore-accurate racial speech across **all 27 playable races**—complete with auto-detection, customizable accent intensity, class flavor, and an independent RP Emotes drawer.
 
-[![TongueCraft Demo Video](https://img.youtube.com/vi/cwasK8fBG_I/maxresdefault.jpg)](https://www.youtube.com/watch?v=cwasK8fBG_I)
+---
 
-***
+## Features
 
-## Key Features
+* **Modular 28-Pack Design:** Install the required **Tonguecraft (Core)** addon plus any combination of the **27 standalone race packs** (`Tonguecraft_<Race>`).
+* **Auto-Detect Race & Class:** Automatically detects your character's race and class on login (with manual override controls) and optionally blends subtle **Class RP Flavor** (Paladin Light, Warlock Fel, Druid wilds, etc.).
+* **Token-Locking Translation Engine:**
+  * Three accent intensity levels: **`LIGHT`** (phrases only), **`MEDIUM`** (balanced), and **`HEAVY`** (full dialect).
+  * Smart RP flavor suffixes (`Auto`, `None`, or `Custom`) that skip questions, short replies, and punctuated lines.
+  * Automatically protects **WoW item/spell/quest hyperlinks** and **Out-Of-Character (OOC)** messages starting with `((`, `[[`, or `(OOC)`.
+* **Custom Translator Window (`/tc`):**
+  * Live 3D character portrait, English input with `0 / 255` counter, live read-only RP preview, and quick-send buttons (`Say`, `Party`, `Raid`, `Guild`, `Yell`, `General`).
+  * One-click scene presets (**Tavern**, **Group**, **Manual**) and utility controls (**Send Raw**, **Copy**, **Clear**).
+* **Independent RP Emotes Drawer:** Categorized emote window (*Greetings*, *Social & Tavern*, *Combat & Action*, *Reactions*) that is movable, resizable, supports custom opacity (`30%`–`100%`), and can stay open even when the main window is closed.
+* **Chat Quick Bar & Minimap Integration:** Includes a movable, lockable chat-attached bar (**TC**, **Auto**, **Emotes**), a draggable minimap button, and native **Retail Addon Compartment** support.
+* **Multi-Page Blizzard Options:** Full settings tree under **Esc > Options > AddOns > TongueCraft** (*Identity*, *Dialect & Suffix*, *Channels*, *Dictionary*, and *Profiles & UI*) with per-character profiles, whisper allowlists, and alt profile copying.
 
--   **Live Auto-Translate & Manual Preview:** Speak naturally in WoW's normal chat box and let TongueCraft convert your message automatically when you press Enter, or switch to **Manual Window Only** mode to preview, copy, or send lines one click at a time.
--   **Categorized RP Emotes Drawer:** Pop-out emote window (*Greetings*, *Social & Tavern*, *Combat & Action*, *Reactions*) that can stay open independently, move freely, resize with dynamically scaled buttons and fonts, and adjust background opacity (**30%–100%**) in Options.
--   **Movable, Lockable & Toggleable Chat Buttons:** Includes a compact chat-attached quick bar (`TC`, `Auto: ON/OFF`, and `Emotes`) near your chat frame that moves together, saves position per character, and can be locked or hidden anytime.
--   **Multi-Page Blizzard Options Tree:** Organized under **Esc > Options > AddOns > TongueCraft** with dedicated sub-pages for *Identity*, *Dialect & Suffix*, *Channels*, *Dictionary*, and *Profiles & UI*.
--   **Modular Core + 27 Race Packs:** A lightweight core engine (`Tonguecraft`) paired with 27 standalone race dialect packs (`Tonguecraft_<Race>`), regularly expanded with new racial wording and phrases. Enable only the races you play directly from WoW's AddOns menu.
--   **Auto-Detect Race & Class (with Manual Overrides):** Automatically matches your character's race and class on login via `UnitRace` / `UnitClass`, with manual `<` / `>` selectors in the **Identity** options page if you want to RP a different identity.
--   **Optional Class RP Flavor:** Blends subtle class-specific terminology for all 13 WoW classes (e.g., Paladin Light phrasing, Warlock Fel terms, Druid Nature terms, Shaman Elements) on top of your racial dialect.
--   **Adjustable Accent Intensity:**
-  -   **LIGHT:** Multi-word phrases only for subtle, effortless readability.
-  -   **MEDIUM (Default):** Balanced mix of phrases, everyday word swaps, and phonetic rules.
-  -   **HEAVY:** Full race dictionary and phonetic patterns.
--   **Smart RP Flavor Endings & Custom Suffixes:** Optional race-specific sign-offs (e.g., _", mon"_, _"! For the Horde!"_, _", lad!"_) with configurable trigger frequency (**25% / 50% / 100%**) and **Auto / None / Custom** suffix modes. Automatically skips questions, short replies, and already-punctuated lines.
--   **Token-Locking Engine:** Locks translated phrases before single-word swaps run, preventing awkward double-translations or word mixing.
--   **Per-Channel Filters:** Independently toggle auto-translation for **Say**, **Yell**, **Party**, **Raid / Instance**, **Guild / Officer**, **Whispers**, **Emote (`/e`)**, and **Public Channels** (`/1` General, `/2` Trade — off by default). Battle.net DMs always stay plain English.
--   **Chat Safety Built In:**
-  -   **Hyperlink Protection:** Item, spell, and quest links are safely preserved and never break.
-  -   **OOC Bypass:** Messages starting with `((`, `[[`, or `(OOC)` pass through untouched in plain English.
--   **Scalable UI & Per-Character Profiles:** Features a draggable, smoothly scalable window (**70%–150%**), crisp edge-textured buttons, `Esc` key support, a draggable **Minimap button**, **Retail Addon Compartment** dropdown support, and independent per-character saved settings (plus alt-profile copying).
+---
 
-***
+## Supported Races (27 Packs)
 
-## Commands & Controls
+| Horde | Alliance | Neutral |
+| :--- | :--- | :--- |
+| Blood Elf | Dark Iron Dwarf | Dracthyr |
+| Goblin | Draenei | Earthen |
+| Highmountain Tauren | Dwarf | Pandaren |
+| Mag'har Orc | Gnome | |
+| Nightborne | Human | |
+| Orc | Kul Tiran | |
+| Skyborne (Windshaper) | Lightforged Draenei | |
+| Tauren | Mechagnome | |
+| Troll (Darkspear) | Night Elf | |
+| Undead (Forsaken) | Skyborne (High Order) | |
+| Vulpera | Void Elf | |
+| Zandalari Troll | Worgen | |
 
-| Command / Control                                                       | Action                                                                   |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| <code>/tc</code> or <code>/tonguecraft</code>                           | Open or close the TongueCraft translator window                          |
-| <code>/tc options</code> or <code>/tc config</code>                     | Open the TongueCraft Options panel                                       |
-| <code>/tc toggle</code>                                                 | Toggle Auto-Translate <strong>ON</strong> or <strong>OFF</strong>        |
-| <code>/tc emote</code>                                                  | Toggle Auto-Translate for Emote (<code>/e</code>)                       |
-| <code>/tc suffix &lt;auto\|none\|text&gt;</code>                          | Set RP ending mode to Auto, None, or a custom suffix                     |
-| <code>/tc chatbar</code>                                                | Show or hide the chat-attached quick buttons                             |
-| <code>/tc lockbar</code>                                                | Lock or unlock the chat-attached quick buttons in place                  |
-| <code>/tc reset</code>                                                  | Reset window/drawer positions, emote opacity, and scale                  |
-| <strong>Minimap Left-Click</strong>                                     | Open or close the TongueCraft window                                     |
-| <strong>Minimap Right-Click</strong>                                    | Toggle Auto-Translate <strong>ON</strong> or <strong>OFF</strong>        |
-| <code>(( text ))</code>, <code>[[ text ]]</code>, or <code>(OOC)</code> | Send an untranslated Out-Of-Character message while Auto-Translate is ON |
+---
 
-***
+## Supported WoW Versions
 
-## Included Race Packs (27)
+* **Retail** (*Midnight* — `12.1.7` / `12.1.5`)
+* **WoW: Forever** (`1.16.x`)
+* **Mists of Pandaria Classic** (`5.5.4`)
+* **The Burning Crusade Classic Anniversary** (`2.5.6`)
+* **Classic Era / Hardcore / Season of Discovery** (`1.15.9`)
 
--   **Horde:** Troll (Darkspear), Orc, Undead (Forsaken), Tauren, Blood Elf, Goblin, Skyborne (Windshaper), Nightborne, Highmountain Tauren, Mag'har Orc, Zandalari Troll, Vulpera
--   **Alliance:** Human, Dwarf, Night Elf, Gnome, Draenei, Worgen, Skyborne (High Order), Void Elf, Lightforged Draenei, Dark Iron Dwarf, Kul Tiran, Mechagnome
--   **Neutral:** Pandaren, Dracthyr, Earthen
+---
 
-***
+## Installation & Updating
 
-## Supported World of Warcraft Versions
+### Via CurseForge App (Recommended)
+Search for **TongueCraft** in the CurseForge App and click **Install** or **Update**.
 
--   **Retail** (_Midnight_ — 12.1.7 / 12.1.5)
--   **WoW: Forever**
--   **Mists of Pandaria Classic** (5.5.4)
--   **The Burning Crusade Classic Anniversary** (2.5.6)
--   **Classic Era / Hardcore / Season of Discovery** (1.15.9)
+### Manual Installation (GitHub Releases)
+1. Download **`Tonguecraft-v2.4.20.zip`** from the [Latest Release](https://github.com/LoreWright-WoW/Tonguecraft/releases/latest).
+2. Extract **`Tonguecraft`** (Required Core) and any **`Tonguecraft_<Race>`** folders you want directly into your World of Warcraft `Interface\AddOns\` directory (overwrite existing files when updating).
+3. Restart World of Warcraft or type `/reload`.
 
-***
+---
 
-## Installation
+## Slash Commands
 
-1.  **CurseForge App (Recommended):** Click **Install** to download `Tonguecraft` and all 27 race packs automatically. Enable or disable individual races anytime in WoW's **AddOns** menu.
-2.  **Manual Installation:** Extract `Tonguecraft` (Core — required) and any desired `Tonguecraft_<Race>` folders directly into your `World of Warcraft\_version_\Interface\AddOns\` directory and restart WoW.
+| Command | Action |
+| :--- | :--- |
+| `/tc` or `/tonguecraft` | Open or close the TongueCraft translator window |
+| `/tc toggle` | Quickly toggle Auto-Translate ON / OFF |
+| `/tc options` | Open the Blizzard **Options > AddOns > TongueCraft** panel |
+| `/tc suffix` | Cycle RP flavor suffix mode (`Auto` / `None` / `Custom`) |
+| `/tc reset` | Reset window positions, scale, and drawer settings to defaults |
 
-***
+---
 
-## Feedback, Bugs & Dialect Suggestions
+## What's New in v2.4.20
 
-Have a phrase suggestion for a race or ran into a bug? Open a report on the [GitHub Issue Tracker](https://github.com/LoreWright-WoW/Tonguecraft/issues) with your WoW version, active race pack, English input, and suggested translation.
-
-***
-
-_Copyright © 2026 LoreWright. All Rights Reserved._
+* **Full 27-Race Dialect & Lore Overhaul:** Audited all 27 race packs to fix grammar/pronoun collisions, mid-sentence capitalization glitches, WoW class/gameplay term conflicts (`lock`, `fire`, `light`, `death`, `skull`, `fury`, `hot`, `kick`, `party`), and overly broad phonetic regex patterns.
+* **Lore & Voice Refinements:** Polished race-specific phrasing across Blood Elf, Mechagnome, Nightborne, Draenei, Lightforged Draenei, Worgen, Kul Tiran, Troll, Zandalari Troll, Orc, Mag'har Orc, Tauren, Pandaren, Undead, Void Elf, Vulpera, and more.
